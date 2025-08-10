@@ -1,0 +1,5 @@
+破解图片防盗链工具
+该文件放入任意支持php环境的网站下即可访问使用，不依赖于任何框架
+
+使用方式传入远程图片地址例如：
+/img.php?url=https://www.baidu.com/img/flexible/logo/pc/result.png
